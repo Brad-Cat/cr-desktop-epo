@@ -1,0 +1,35 @@
+{
+  "cutoff": "2026-12-19T10:18:29Z",
+  "log": [
+    {
+      "url": "https://igs.bkg.bund.de/root_ftp/IGS/products/2449/IGS0OPSULT_20263520600_02D_15M_ORB.SP3.gz",
+      "fetched_at": "2026-12-19T10:18:32Z",
+      "sha256": "4d63ac62c58288524a75cc8f23b7c74d6c63f6c4c0544075e3bd06b0c910c197"
+    },
+    {
+      "url": "https://igs.bkg.bund.de/root_ftp/IGS/products/2449/IGS0OPSULT_20263510600_02D_15M_ORB.SP3.gz",
+      "fetched_at": "2026-12-19T10:18:34Z",
+      "sha256": "9b21ab0bf4b3084a89af9e4c637f3a2a068c70dfb2be2b32a19a482b6ee83fba"
+    },
+    {
+      "url": "https://datacenter.iers.org/products/eop/rapid/daily/finals2000A.daily",
+      "fetched_at": "2026-12-19T10:18:35Z",
+      "sha256": "5f68ea112586faa2abdc1f8b91e4cae238ce6129a100201cddea159f5e96a051"
+    },
+    {
+      "url": "https://icgem.gfz.de/getmodel/zip/971b0a3b49a497910aad23cd85e066d4cd9af0aeafe7ce6301a696bed8570be3/EGM96.zip",
+      "fetched_at": "2026-12-19T10:18:37Z",
+      "sha256": "0659e23e1e26185391a42fc7a175a3e781ef6d8a1535806f44264ee24ad82274"
+    },
+    {
+      "url": "https://www.navcen.uscg.gov/sites/default/files/gps/opsadvisory/current_opsadvisory.oa1",
+      "fetched_at": "2026-12-19T10:18:40Z",
+      "sha256": "7264dde2a3ae335325e55c656bd9f9d77a5e0d1060b2035ad35c4ac22f7ad7ac"
+    },
+    {
+      "url": "https://www.navcen.uscg.gov/sites/default/files/gps/nanu/current_nanu.nnu",
+      "fetched_at": "2026-12-19T10:18:40Z",
+      "sha256": "5140de1debc8bb159ca3d21ad175e78048404eded62a0da06bacf4e6cdf0b03f"
+    }
+  ]
+}
